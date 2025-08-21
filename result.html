@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result</title>
+</head>
+<body>
+    <h1>Your Answer is :</h1>
+    <p id="ans1"></p>
+    <p id="ans2"></p>
+    <p id="ans3"></p>
+    <p id="ans4"></p>
+    <p id="ans5"></p>
+     <script>
+        for (let i = 1; i <= 5; i++) {
+            document.getElementById("ans" + i).innerText = 
+                `Q${i}: ` + localStorage.getItem("ans" + i);
+        }
+    </script>
+</body>
+</html>
